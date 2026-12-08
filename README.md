@@ -10,6 +10,7 @@
 | [0391-perfect-rectangle](https://github.com/rounakkhapre2001/DSA365/tree/master/0391-perfect-rectangle) |
 | [0393-utf-8-validation](https://github.com/rounakkhapre2001/DSA365/tree/master/0393-utf-8-validation) |
 | [0399-evaluate-division](https://github.com/rounakkhapre2001/DSA365/tree/master/0399-evaluate-division) |
+| [0403-frog-jump](https://github.com/rounakkhapre2001/DSA365/tree/master/0403-frog-jump) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rounakkhapre2001/DSA365/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rounakkhapre2001/DSA365/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0835-image-overlap](https://github.com/rounakkhapre2001/DSA365/tree/master/0835-image-overlap) |
@@ -180,6 +181,7 @@
 | [0115-distinct-subsequences](https://github.com/rounakkhapre2001/DSA365/tree/master/0115-distinct-subsequences) |
 | [0392-is-subsequence](https://github.com/rounakkhapre2001/DSA365/tree/master/0392-is-subsequence) |
 | [0397-integer-replacement](https://github.com/rounakkhapre2001/DSA365/tree/master/0397-integer-replacement) |
+| [0403-frog-jump](https://github.com/rounakkhapre2001/DSA365/tree/master/0403-frog-jump) |
 | [0678-valid-parenthesis-string](https://github.com/rounakkhapre2001/DSA365/tree/master/0678-valid-parenthesis-string) |
 | [0940-distinct-subsequences-ii](https://github.com/rounakkhapre2001/DSA365/tree/master/0940-distinct-subsequences-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/rounakkhapre2001/DSA365/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
