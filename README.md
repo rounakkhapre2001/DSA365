@@ -29,6 +29,7 @@
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/rounakkhapre2001/DSA365/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rounakkhapre2001/DSA365/tree/master/2097-valid-arrangement-of-pairs) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/rounakkhapre2001/DSA365/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2301-match-substring-after-replacement](https://github.com/rounakkhapre2001/DSA365/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/rounakkhapre2001/DSA365/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/rounakkhapre2001/DSA365/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/rounakkhapre2001/DSA365/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -80,6 +81,7 @@
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/rounakkhapre2001/DSA365/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/rounakkhapre2001/DSA365/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/rounakkhapre2001/DSA365/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/rounakkhapre2001/DSA365/tree/master/2301-match-substring-after-replacement) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/rounakkhapre2001/DSA365/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/rounakkhapre2001/DSA365/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/rounakkhapre2001/DSA365/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -252,6 +254,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rounakkhapre2001/DSA365/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/rounakkhapre2001/DSA365/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/rounakkhapre2001/DSA365/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/rounakkhapre2001/DSA365/tree/master/2301-match-substring-after-replacement) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/rounakkhapre2001/DSA365/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/rounakkhapre2001/DSA365/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/rounakkhapre2001/DSA365/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -583,4 +586,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/rounakkhapre2001/DSA365/tree/master/2097-valid-arrangement-of-pairs) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/rounakkhapre2001/DSA365/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
