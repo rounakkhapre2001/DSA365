@@ -11,6 +11,7 @@
 | [0393-utf-8-validation](https://github.com/rounakkhapre2001/DSA365/tree/master/0393-utf-8-validation) |
 | [0399-evaluate-division](https://github.com/rounakkhapre2001/DSA365/tree/master/0399-evaluate-division) |
 | [0403-frog-jump](https://github.com/rounakkhapre2001/DSA365/tree/master/0403-frog-jump) |
+| [0406-queue-reconstruction-by-height](https://github.com/rounakkhapre2001/DSA365/tree/master/0406-queue-reconstruction-by-height) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rounakkhapre2001/DSA365/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rounakkhapre2001/DSA365/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0835-image-overlap](https://github.com/rounakkhapre2001/DSA365/tree/master/0835-image-overlap) |
@@ -360,6 +361,7 @@
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/rounakkhapre2001/DSA365/tree/master/0389-find-the-difference) |
+| [0406-queue-reconstruction-by-height](https://github.com/rounakkhapre2001/DSA365/tree/master/0406-queue-reconstruction-by-height) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rounakkhapre2001/DSA365/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1096-brace-expansion-ii](https://github.com/rounakkhapre2001/DSA365/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/rounakkhapre2001/DSA365/tree/master/1202-smallest-string-with-swaps) |
@@ -440,6 +442,7 @@
 ## Segment Tree
 |  |
 | ------- |
+| [0406-queue-reconstruction-by-height](https://github.com/rounakkhapre2001/DSA365/tree/master/0406-queue-reconstruction-by-height) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/rounakkhapre2001/DSA365/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/rounakkhapre2001/DSA365/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/rounakkhapre2001/DSA365/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -497,6 +500,7 @@
 ## Binary Indexed Tree
 |  |
 | ------- |
+| [0406-queue-reconstruction-by-height](https://github.com/rounakkhapre2001/DSA365/tree/master/0406-queue-reconstruction-by-height) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/rounakkhapre2001/DSA365/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/rounakkhapre2001/DSA365/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/rounakkhapre2001/DSA365/tree/master/3841-palindromic-path-queries-in-a-tree) |
