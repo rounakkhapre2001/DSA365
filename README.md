@@ -12,6 +12,7 @@
 | [0399-evaluate-division](https://github.com/rounakkhapre2001/DSA365/tree/master/0399-evaluate-division) |
 | [0403-frog-jump](https://github.com/rounakkhapre2001/DSA365/tree/master/0403-frog-jump) |
 | [0406-queue-reconstruction-by-height](https://github.com/rounakkhapre2001/DSA365/tree/master/0406-queue-reconstruction-by-height) |
+| [0407-trapping-rain-water-ii](https://github.com/rounakkhapre2001/DSA365/tree/master/0407-trapping-rain-water-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rounakkhapre2001/DSA365/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rounakkhapre2001/DSA365/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0835-image-overlap](https://github.com/rounakkhapre2001/DSA365/tree/master/0835-image-overlap) |
@@ -391,6 +392,7 @@
 | [0301-remove-invalid-parentheses](https://github.com/rounakkhapre2001/DSA365/tree/master/0301-remove-invalid-parentheses) |
 | [0399-evaluate-division](https://github.com/rounakkhapre2001/DSA365/tree/master/0399-evaluate-division) |
 | [0404-sum-of-left-leaves](https://github.com/rounakkhapre2001/DSA365/tree/master/0404-sum-of-left-leaves) |
+| [0407-trapping-rain-water-ii](https://github.com/rounakkhapre2001/DSA365/tree/master/0407-trapping-rain-water-ii) |
 | [1096-brace-expansion-ii](https://github.com/rounakkhapre2001/DSA365/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/rounakkhapre2001/DSA365/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/rounakkhapre2001/DSA365/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -401,6 +403,7 @@
 |  |
 | ------- |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/rounakkhapre2001/DSA365/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
+| [0407-trapping-rain-water-ii](https://github.com/rounakkhapre2001/DSA365/tree/master/0407-trapping-rain-water-ii) |
 | [0835-image-overlap](https://github.com/rounakkhapre2001/DSA365/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/rounakkhapre2001/DSA365/tree/master/1254-number-of-closed-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/rounakkhapre2001/DSA365/tree/master/1992-find-all-groups-of-farmland) |
@@ -502,6 +505,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0407-trapping-rain-water-ii](https://github.com/rounakkhapre2001/DSA365/tree/master/0407-trapping-rain-water-ii) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/rounakkhapre2001/DSA365/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/rounakkhapre2001/DSA365/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/rounakkhapre2001/DSA365/tree/master/3947-maximum-number-of-items-from-sale-ii) |
