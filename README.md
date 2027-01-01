@@ -164,6 +164,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/rounakkhapre2001/DSA365/tree/master/0004-median-of-two-sorted-arrays) |
+| [0278-first-bad-version](https://github.com/rounakkhapre2001/DSA365/tree/master/0278-first-bad-version) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/rounakkhapre2001/DSA365/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0400-nth-digit](https://github.com/rounakkhapre2001/DSA365/tree/master/0400-nth-digit) |
 | [1201-ugly-number-iii](https://github.com/rounakkhapre2001/DSA365/tree/master/1201-ugly-number-iii) |
@@ -681,4 +682,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/rounakkhapre2001/DSA365/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/rounakkhapre2001/DSA365/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
